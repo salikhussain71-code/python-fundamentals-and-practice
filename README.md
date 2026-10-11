@@ -1,82 +1,103 @@
-# python-learning-log
-Daily Python practice — exercises, programs, and notes from zero to proficient.
+# Python Fundamentals and Practice
 
-**Started:** May 2026
-**Goal:** Build solid Python foundations BS CS at IQRA University Islamabad (Fall 2026)
+A structured collection of Python exercises, programming fundamentals, small programs, and learning notes.
 
----
+## Overview
 
-## Why this exists
+This repository documents my practical work with Python, from basic syntax to functions, data structures, exception handling, modules, and command-line programs.
 
-I come from an F.Sc. Pre-Medical background. I have no prior programming experience. This repository documents every step — from the first print statement to object-oriented programming — without skipping anything.
+The goal is to build a strong foundation in programming, problem-solving, and writing readable, maintainable code.
 
-I keep this public for two reasons: accountability and usefulness to other beginners from similar backgrounds.
+## Learning Objectives
 
----
+- Understand Python syntax, variables, data types, and operators.
+- Practice conditional statements, loops, and functions.
+- Work with lists, tuples, dictionaries, and sets.
+- Handle errors and exceptions appropriately.
+- Understand modules, imports, and code organization.
+- Build small command-line programs.
+- Develop algorithmic thinking and debugging skills.
+- Progress toward data analysis and machine learning after mastering the fundamentals.
 
-## Learning roadmap
+## Repository Structure
 
-**Month 1 — Core Python**
-- Week 1: Variables, data types, input/output, basic operators
-- Week 2: Conditionals (if/else), loops (for, while)
-- Week 3: Functions, scope, return values
-- Week 4: Lists, tuples, dictionaries, sets
-
-**Month 2 — Intermediate Python**
-- File handling (reading and writing files)
-- Error handling (try/except)
-- Object-oriented programming (classes, objects)
-- Modules and imports
-- Basic algorithms (sorting, searching)
-
-**Month 3 — Applied Python**
-- NumPy basics
-- Pandas basics
-- Simple data analysis
-- First machine learning experiment (scikit-learn)
-
----
-
-## Folder structure
-
-```
-python-learning-log/
-│
-├── week-01/          ← Variables, print, input
-├── week-02/          ← Conditionals and loops
-├── week-03/          ← Functions
-├── week-04/          ← Data structures
-├── month-02/         ← Intermediate topics
-├── month-03/         ← Applied projects
-└── notes/            ← Written explanations of concepts I found difficult
+```text
+python-fundamentals-and-practice/
+├── week-01/
+├── week02/
+├── week03/
+├── week04/
+├── week05/
+├── week06/
+├── week07/
+├── week08/
+├── README.md
+└── learning certificates and other supporting files
 ```
 
----
+Each weekly folder contains exercises or programs related to the topics practiced during that period.
 
-## Progress log
+## Topics Practiced
 
-| Week | Topic | Status |
-|------|-------|--------|
-| Week 1 | Variables, data types, print | Done |
-| Week 2 | Conditionals, loops | ⏳ In Progress|
-| Week 3 | Functions | ⏳ Upcoming |
-| Week 4 | Data structures | ⏳ Upcoming |
+The repository includes work involving:
 
----
+- Variables, data types, and basic operations
+- Lists, indexing, loops, and range
+- Random number generation
+- Exception handling with `try`, `except`, and `else`
+- Command-line arguments
+- Working with third-party Python packages
+- Organizing code into modules
+- Preventing unintended execution when a module is imported
 
-## Resources I'm using
+See the individual folders for the corresponding exercises and implementation details.
 
-- Official Python documentation: https://docs.python.org/3/
-- Python.org beginner guide: https://wiki.python.org/moin/BeginnersGuide
-- W3Schools Python: https://www.w3schools.com/python/
+## How to Run the Programs
 
-No paid courses. Everything free.
+1. Install Python 3 from the official website: https://www.python.org/downloads/
+2. Clone the repository:
 
----
+   ```bash
+   git clone https://github.com/salikhussain71-code/python-fundamentals-and-practice.git
+   ```
 
-*If you're a student starting from zero — this repo is proof it's possible. Follow along.*
+3. Enter the repository directory:
 
----
+   ```bash
+   cd python-fundamentals-and-practice
+   ```
 
+4. Open the relevant weekly folder and select a Python file.
+5. Run the program:
 
-#
+   ```bash
+   python filename.py
+   ```
+
+   Replace `filename.py` with the actual file name.
+
+Some exercises may require additional packages. Check the relevant file or folder instructions before running them.
+
+## Learning Resources
+
+- [Official Python Documentation](https://docs.python.org/3/)
+- [Python Beginner's Guide](https://wiki.python.org/moin/BeginnersGuide)
+
+## Future Learning Goals
+
+- Strengthen data structures and algorithms.
+- Practice object-oriented programming.
+- Improve code readability, testing, and debugging.
+- Learn NumPy and pandas.
+- Build small data analysis projects.
+- Begin machine learning projects after developing the required foundations.
+
+These are learning goals, not claims of completed work.
+
+## About
+
+I am a Computer Science student building programming fundamentals through practical Python exercises and small projects.
+
+This repository serves as a public record of my learning, experimentation, and progress.
+
+**GitHub:** [@salikhussain71-code](https://github.com/salikhussain71-code)
